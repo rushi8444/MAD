@@ -1,0 +1,19 @@
+{
+  "name": "question_18",
+  "dependencies": {
+    "react-native": "0.86.3",
+    "expo-camera": "~57.0.0",
+    "expo-status-bar": "~57.0.1",
+    "expo": "~57.0.26",
+    "react": "19.2.3"
+  },
+  "main": "index.js",
+  "private": true,
+  "scripts": {
+    "ios": "expo start --ios",
+    "start": "expo start",
+    "android": "expo start --android",
+    "web": "expo start --web"
+  },
+  "version": "1.0.0"
+}
